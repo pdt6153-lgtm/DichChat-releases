@@ -1,9 +1,9 @@
 {
   "applicationId": "com.dichchat.android",
-  "versionCode": 21300,
-  "versionName": "2.13.0",
-  "downloadUrl": "https://github.com/pdt6153-lgtm/DichChat-releases/releases/download/android-v2.13.0/01_DichChat_Android_2.13.0_arm64.apk",
-  "sha256": "d20c23598982d387c50d81d1df6d3233ba80bcfd000cd117473acda80cc18193",
-  "bytes": 26678687,
-  "notes": "# Dịch Chat Android 2.13.0\n\n- Thêm nút Dịch nhỏ khi bôi đen chữ trong ứng dụng có cung cấp sự kiện chọn chữ; mở bảng dịch nổi với chữ gốc có thể sửa, bản dịch, phiên âm, nghe và sao chép.\n- Thêm Khoanh vùng OCR trực tiếp trên màn hình (Android 11+), cắt đúng vùng trước khi OCR trên máy; có Hủy/Back, dừng khi xoay màn hình và dọn ảnh tạm.\n- Thêm Chèn vào ô soạn đã chọn, giữ phần chữ trước/sau con trỏ; kiểm tra lại khả năng sửa, nội dung, ứng dụng, cửa sổ và thời hạn trước khi chèn. Không tự gửi tin nhắn.\n- Giữ menu Dịch nhanh và Chia sẻ làm lựa chọn khi ứng dụng không hỗ trợ nút bôi đen/chèn trực tiếp. Sửa chế độ activity để trả kết quả thay thế cho menu Dịch nhanh.\n- Thêm hướng dẫn đồng ý/bật dịch vụ Trợ năng trong app; có tùy chọn tắt nút nhỏ hoặc tạm dừng tính năng. Không tự dịch khi chỉ bôi đen, không thao tác vào ô mật khẩu, không vượt qua bảo vệ chụp màn hình.\n- OCR tiếng Việt chuyển đúng sang chiều trả lời. Giữ kênh cập nhật Android riêng, dữ liệu và chữ ký bản cũ.\n\nYêu cầu: Android 8 trở lên, arm64; khoanh trực tiếp màn hình cần Android 11 trở lên và dịch vụ Dịch Chat được người dùng bật trong Trợ năng. Một số ứng dụng không cung cấp phần chữ được chọn hoặc không hỗ trợ chèn; dùng Dịch nhanh/Chia sẻ/Sao chép trong trường hợp đó.\n\nAPK đã qua kiểm thử tự động, kiểm tra Android lint và xác minh chữ ký. Chưa kiểm thử trực tiếp trên điện thoại người dùng; không khẳng định mọi ứng dụng chat đều tương thích hoàn toàn. Cài đè bản cũ để giữ dữ liệu.\n"
+  "versionCode": 21301,
+  "versionName": "2.13.1",
+  "downloadUrl": "https://github.com/pdt6153-lgtm/DichChat-releases/releases/download/android-v2.13.1/01_DichChat_Android_2.13.1_arm64.apk",
+  "sha256": "c12d6ea201fe3e99d41725cc265b42fe476df1e05637be159bc3929a4611780c",
+  "bytes": 27013189,
+  "notes": "# Dịch Chat Android 2.13.1\n\n- Tự kiểm tra bản mới khi mở app và định kỳ ở nền; tự tải qua Wi-Fi/mạng không tính phí theo mặc định.\n- Tải tiếp khi đóng giao diện; có tiến độ, chờ mạng, thử lại và tùy chọn dùng dữ liệu di động.\n- Thông báo Đã tải mở thẳng phần Cài đặt trong app. Màn hình chính và bảng dịch nổi hiển thị bản đã sẵn sàng, không cần mở GitHub.\n- Kiểm tra lại SHA-256, tên gói, phiên bản và chữ ký trước khi mở trình cài Android. Có Để sau, hủy lượt tải và chống nhắc lại cùng phiên bản.\n- Giữ bôi đen, OCR màn hình, Chèn, lịch sử, API key, từ điển riêng và chữ ký của bản cũ.\n\n48 kiểm thử tự động đạt, lint không có lỗi chặn. Chưa thử trực tiếp lịch nền và cài đặt trên điện thoại người dùng. Android/HyperOS có thể trì hoãn tác vụ nền; có thể bấm Kiểm tra ngay trong app.\n\nNgười dùng đang ở 2.13.0 có thể bấm Cập nhật ứng dụng → Tải bản cập nhật → Cài đặt để nhận bản này. Từ 2.13.1, app tự tải bản mới theo cài đặt của bạn; bước cài được xác nhận trong Android.\n"
 }
